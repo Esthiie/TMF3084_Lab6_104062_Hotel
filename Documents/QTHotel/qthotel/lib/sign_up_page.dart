@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'login_page.dart';
 import 'dashboard_page.dart';
 
@@ -104,8 +105,8 @@ class _SignUpPageState extends State<SignUpPage> {
                             : Icons.visibility,
                       ),
                       onPressed: () => setState(
-                            () =>
-                        _obscureConfirmPassword = !_obscureConfirmPassword,
+                        () =>
+                            _obscureConfirmPassword = !_obscureConfirmPassword,
                       ),
                     ),
                   ),
